@@ -54,18 +54,19 @@ flowchart TD
 
 AI is proposed as an input assistant, not as the final authority for inheritance shares. The calculation engine should be deterministic, auditable and independently tested. Offline availability of AI features will depend on the selected implementation.
 
-## Planned repositories
+## Project repositories
 
 | Repository | Responsibility |
 | --- | --- |
-| `.github` | Organization profile and shared documentation |
+| `.github` | Public organization profile and shared documentation |
+| `.github-private` | Internal organization profile and team resources |
 | `qistas-core` | Rule-based calculation engine and test cases |
 | `qistas-mobile` | Mobile application |
 | `qistas-web` | Web application |
 | `qistas-ai` | AI-assisted data processing |
 | `qistas-docs` | Requirements, architecture, legal references and academic documentation |
 
-The repository structure is a proposal; additional repositories have not yet been created.
+The listed project repositories have been initialized. Implementation is in the planning stage. The application and documentation repositories are private.
 
 ## Development roadmap
 
